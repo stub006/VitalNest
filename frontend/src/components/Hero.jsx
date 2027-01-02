@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom'
+
 function Hero() {
   return (
     <section className="px-8 py-20 text-center bg-blue-50">
@@ -10,9 +12,12 @@ function Hero() {
         daily wellness check-ins, reminders and safety updates.
       </p>
 
-      <button className="mt-8 px-6 py-3 bg-blue-700 text-white rounded-lg">
+      <Link
+        to="/login"
+        className="inline-block mt-8 px-6 py-3 bg-blue-700 text-white rounded-lg hover:bg-blue-800"
+      >
         Get Started
-      </button>
+      </Link>
     </section>
   )
 }
