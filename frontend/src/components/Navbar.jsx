@@ -13,6 +13,10 @@ function Navbar() {
         <a href="/login">Login</a>
       </div>
 
+      <div className="text-2xl text-blue-700" title="Profile">
+        👤
+      </div>
+
     </nav>
   )
 }
